@@ -1,11 +1,11 @@
 provider "aws" {
-  region = "us-east-1"
+  region = "ap-southeast-2"
 }
 
 # 1. EC2 Instance
 resource "aws_instance" "my_ec2" {
   ami           = "ami-0c02fb55956c7d316"
-  instance_type = "t2.micro"
+  instance_type = "t3.micro"
 
   tags = {
     Name = "Terraform-Assignment-EC2"
@@ -27,7 +27,7 @@ resource "aws_db_instance" "my_rds" {
 
 # 3. S3 Bucket
 resource "aws_s3_bucket" "my_bucket" {
-  bucket = "waqasjamal1-terraform-assignment-3-bucket"
+  bucket = "bilaljamal-terraform-assignment-3-bucket-2026"
 
   tags = {
     Name = "Terraform-Assignment-S3"
